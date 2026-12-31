@@ -1,8 +1,11 @@
 .env
 runs/
+inference/
+crops/
 *.zip
 Photo-Enforced-Sign-Detection-2/
 Photo-Enforced-Sign-Detection-5/
 Photo-Enforced-Sign-Detection-8/
 __pycache__/
 *.mp4
+*.avi
